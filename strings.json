@@ -1,0 +1,45 @@
+{
+  "title": "Google Photos (Ambient API)",
+  "config": {
+    "step": {
+      "pick_implementation": {
+        "title": "Authenticate with Google",
+        "description": "Sign in with your Google account to authorise Home Assistant to use the Google Photos Ambient API."
+      },
+      "device_name": {
+        "title": "Name your ambient device",
+        "description": "Home Assistant will register itself as an ambient display device in your Google Photos account. Give it a recognisable name — you will see it inside the Google Photos app when selecting which photos to show.\n\nOnce setup is complete, open the Google Photos app, go to **Devices** and select which albums or collections to display on **{ambient_docs_url}**.",
+        "data": {
+          "name": "Device name"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This device is already configured.",
+      "missing_configuration": "The integration is not fully configured. Please check your credentials.",
+      "oauth_error": "An OAuth error occurred. Please try again.",
+      "oauth_failed": "Authentication failed. Check your Client ID and Secret.",
+      "oauth_timeout": "The authentication request timed out.",
+      "oauth_unauthorized": "Authorisation was denied.",
+      "cannot_create_device": "Could not create an ambient device via the Google Photos API. Check your credentials and try again."
+    },
+    "error": {
+      "cannot_create_device": "Failed to register an ambient device. Verify your Client ID and Secret have access to the Photos Ambient API."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Google Photos options",
+        "description": "Update the device name or how often images rotate.",
+        "data": {
+          "name": "Device name",
+          "update_interval": "Update interval"
+        }
+      }
+    },
+    "error": {
+      "cannot_rename_device": "Failed to rename the device via the Google Photos API."
+    }
+  }
+}

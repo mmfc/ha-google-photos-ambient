@@ -1,0 +1,27 @@
+next_media:
+  name: Next media
+  description: >
+    Advance to the next media item for a Google Photos ambient device.
+    If no entity_id is provided, all devices are advanced.
+  fields:
+    entity_id:
+      name: Entity
+      description: >
+        Entity ID of a Google Photos camera entity.
+        Omit to advance all Google Photos cameras.
+      required: false
+      selector:
+        entity:
+          integration: google_photos
+          domain: camera
+    mode:
+      name: Selection mode
+      description: >
+        How to select the next image.
+        Defaults to the current setting on the entity.
+      required: false
+      selector:
+        select:
+          options:
+            - Random
+            - Album order

@@ -1,0 +1,16 @@
+{
+  "domain": "google_photos",
+  "name": "Google Photos (Ambient API)",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/Daanoz/ha-google-photos",
+  "issue_tracker": "https://github.com/Daanoz/ha-google-photos/issues",
+  "dependencies": ["application_credentials"],
+  "codeowners": ["@Daanoz"],
+  "requirements": [],
+  "iot_class": "cloud_polling",
+  "application_credentials": {
+    "oauth2_authorize_url": "https://accounts.google.com/o/oauth2/v2/auth",
+    "oauth2_token_url": "https://oauth2.googleapis.com/token"
+  }
+}
